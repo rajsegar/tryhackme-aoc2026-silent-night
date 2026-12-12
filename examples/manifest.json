@@ -1,0 +1,8 @@
+{
+  "depot": "Cypher Creek Supply Depot",
+  "manifest": "2.3",
+  "cipher": "rc4",
+  "key": "depot token",
+  "encoding": "hex",
+  "sealed": "dc1d91063867819b6ed4940a6eba2dede7b7a87c35058190"
+}

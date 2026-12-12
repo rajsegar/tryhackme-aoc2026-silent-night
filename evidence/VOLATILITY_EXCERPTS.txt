@@ -1,0 +1,12 @@
+Selected original Volatility 3 observations from 2026-11-25 capture.
+This is NOT the complete Volatility output; no process environment secrets are included.
+
+[windows.pslist — selected rows]
+8844	2720	DepotView.exe	0xd909735f5300	1	-	1	False	2026-11-25 14:15:19.000000 UTC	N/A	Disabled
+8852	8844	conhost.exe	0xd90973f860c0	5	-	1	False	2026-11-25 14:15:19.000000 UTC	N/A	Disabled
+
+[windows.dlllist --pid 8844 — selected rows]
+8844	DepotView.exe	0x7fff00690000	0x7000	VERSION.dll	C:\Users\clara.frost\AppData\Local\CypherCreek\DepotView\VERSION.dll	6	2026-11-25 14:15:19.000000 UTC	Disabled
+8844	DepotView.exe	0x7fff17310000	0xa000	version.dll	C:\Windows\system32\version.dll	6	2026-11-25 14:15:19.000000 UTC	Disabled
+
+Note: Raw outputs remain on the analyst computer; use SHA-256 from HASH_MANIFEST.md to identify extracted artefacts.
