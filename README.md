@@ -6,15 +6,6 @@
 
 This project documents a Windows/PowerShell investigation carried out on **11–12 December 2026** using a Windows memory image, a network capture and extracted artefacts from TryHackMe's **Silent Night** lab. Instead of presenting an unexplained answer, it preserves the evidence chain, failed commands, environment fixes, and reproducible scripts.
 
-## Start here
-
-- **[Medium private draft](MEDIUM_DRAFT.md)** — full chronological story and command appendix.
-- **[Upload instructions](UPLOAD_TO_GITHUB.md)** — create a private GitHub repo and push from Windows.
-- **[Evidence inventory](evidence/HASH_MANIFEST.md)** — verifiable hashes and source artefacts.
-- **[Investigation timeline](evidence/INVESTIGATION_TIMELINE.md)** — evidence chain in reading order.
-- **[Selected Volatility log rows](evidence/VOLATILITY_EXCERPTS.txt)** and **[TLS metadata](evidence/TLS_SESSION_EVIDENCE.md)**.
-- **[Setup and troubleshooting](SETUP_AND_TROUBLESHOOTING.md)** — every major error and fix.
-- **[Privacy and publication rules](REPOSITORY_PRIVACY.md)** — why this full repo must remain private while the room is active.
 
 ## At a glance
 
