@@ -302,6 +302,6 @@ The unit tests use synthetic data, including a published RC4 test vector, to che
 - [MITRE ATT&CK T1574.001 — DLL Search Order Hijacking](https://attack.mitre.org/techniques/T1574/001/)
 - [Teja Punna's Silent Night walkthrough](https://tejapunna.in/blog/tryhackme-aoc-2026-side-quest-5-silent-night-walkthrough), used as a supplementary learning reference. All commands, checkpoints and evidence in this repository reflect our own verified lab session; this README is independently written.
 
-**Author:** Rajsegar Alagarathnam · MSc Cyber Security · Security Research / Digital Forensics
+**Author:** Rajsegar Alagarathnam · MSc Cyber Security · Security Research / Pentesting /Red Team
 
 *Lab-only investigation. Never apply private-key recovery or network decryption to systems or traffic without authorization.*
