@@ -1,0 +1,2 @@
+# Python 3.13 / Windows lab: version installed and verified during this investigation
+cryptography==51.0.1
